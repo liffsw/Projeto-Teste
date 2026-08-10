@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Figtree:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Figtree', sans-serif;
+  --font-serif: 'Fraunces', serif;
+}
+
+@theme inline {
+  --color-background: #F5F2ED;
+  --color-foreground: #1A1816;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #1A1816;
+  --color-primary: #1B506A;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #E8F2F6;
+  --color-secondary-foreground: #1B506A;
+  --color-muted: #EDEAE4;
+  --color-muted-foreground: #78736E;
+  --color-accent: #6A9E86;
+  --color-accent-foreground: #FFFFFF;
+  --color-border: #DDD9D3;
+  --color-ring: #1B506A;
+  --color-sidebar: #0E2233;
+  --color-sidebar-fg: #C8DDE8;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+
+.dark {
+  --color-background: #111827;
+  --color-foreground: #F9FAFB;
+  --color-card: #1F2937;
+  --color-card-foreground: #F9FAFB;
+  --color-primary: #4F8FB6;
+  --color-primary-foreground: #F9FAFB;
+  --color-secondary: #374151;
+  --color-secondary-foreground: #F9FAFB;
+  --color-muted: #374151;
+  --color-muted-foreground: #CBD5E1;
+  --color-accent: #6EE7B7;
+  --color-accent-foreground: #0F172A;
+  --color-border: #4B5563;
+  --color-ring: #4F8FB6;
+  --color-sidebar: #020617;
+  --color-sidebar-fg: #E2E8F0;
+}
+
+html, body, #root {
+  height: 100%;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+*:hover {
+  scrollbar-color: #DDD9D3 transparent;
+}
